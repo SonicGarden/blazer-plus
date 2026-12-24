@@ -1,0 +1,4 @@
+test:
+  adapter: sqlite3
+  # Relative to spec/dummy, so this is tmp/ of the repository.
+  database: ../../tmp/dummy_test.sqlite3
