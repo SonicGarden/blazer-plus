@@ -1,0 +1,6 @@
+data_sources:
+  main:
+    adapter: sql
+
+audit: false
+user_method: current_user
